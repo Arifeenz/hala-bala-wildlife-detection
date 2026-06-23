@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Model weights (ไฟล์ใหญ่ - host แยกต่างหาก)
+*.pt
+*.pth
+*.weights
+
+# ไฟล์วิดีโอตัวอย่าง (ไฟล์ใหญ่)
+*.mp4
+*.mov
+*.avi
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
